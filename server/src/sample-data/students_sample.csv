@@ -1,0 +1,16 @@
+studentId,name,email,course,grade,date
+CS2026-001,Aarav Sharma,aarav.sharma@example.edu,B.Tech Computer Science,Distinction (9.4 CGPA),2026-06-15
+CS2026-002,Priya Patel,priya.patel@example.edu,B.Tech Computer Science,Distinction (9.1 CGPA),2026-06-15
+CS2026-003,Rohan Verma,rohan.verma@example.edu,B.Tech Computer Science,First Class (8.6 CGPA),2026-06-15
+CS2026-004,Ananya Iyer,ananya.iyer@example.edu,B.Tech Computer Science,Distinction (9.8 CGPA),2026-06-15
+CS2026-005,Vikram Singh,vikram.singh@example.edu,B.Tech Computer Science,First Class (8.2 CGPA),2026-06-15
+CS2026-006,Neha Gupta,neha.gupta@example.edu,B.Tech Computer Science,Distinction (9.5 CGPA),2026-06-15
+CS2026-007,Kabir Mehta,kabir.mehta@example.edu,B.Tech Computer Science,First Class (8.4 CGPA),2026-06-15
+CS2026-008,Zoya Khan,zoya.khan@example.edu,B.Tech Computer Science,Distinction (9.3 CGPA),2026-06-15
+CS2026-009,Aditya Nair,aditya.nair@example.edu,B.Tech Computer Science,First Class (7.9 CGPA),2026-06-15
+CS2026-010,Sanya Malhotra,sanya.m@example.edu,B.Tech Computer Science,Distinction (9.0 CGPA),2026-06-15
+CS2026-011,Ishaan Deshmukh,ishaan.d@example.edu,B.Tech Computer Science,First Class (8.1 CGPA),2026-06-15
+CS2026-012,Diya Reddy,diya.reddy@example.edu,B.Tech Computer Science,Distinction (9.7 CGPA),2026-06-15
+CS2026-013,Arjun Kapoor,arjun.k@example.edu,B.Tech Computer Science,First Class (8.5 CGPA),2026-06-15
+CS2026-014,Tanvi Sen,tanvi.sen@example.edu,B.Tech Computer Science,Distinction (9.2 CGPA),2026-06-15
+CS2026-015,Farhan Akhtar,farhan.a@example.edu,B.Tech Computer Science,First Class (8.0 CGPA),2026-06-15

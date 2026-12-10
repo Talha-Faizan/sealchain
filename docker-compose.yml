@@ -1,0 +1,64 @@
+version: "3.8"
+
+services:
+  # 1. PostgreSQL Database for Off-Chain Metadata & Event Indexer
+  postgres:
+    image: postgres:16-alpine
+    container_name: sealchain-postgres
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgrespassword
+      POSTGRES_DB: sealchain
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./server/src/database/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+
+  # 2. Local Hardhat Blockchain Node (Simulates Polygon Amoy / Ethereum Sepolia)
+  hardhat-node:
+    build:
+      context: ./contracts
+      dockerfile: Dockerfile
+    container_name: sealchain-hardhat
+    restart: always
+    ports:
+      - "8545:8545"
+    command: ["npm", "run", "node"]
+
+  # 3. SealChain Backend API & Relayer Service
+  server:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    container_name: sealchain-server
+    restart: always
+    depends_on:
+      - postgres
+      - hardhat-node
+    environment:
+      PORT: 5000
+      NODE_ENV: development
+      DATABASE_URL: postgresql://postgres:postgrespassword@postgres:5432/sealchain
+      LOCAL_RPC_URL: http://hardhat-node:8545
+      FRONTEND_URL: http://localhost:3000
+    ports:
+      - "5000:5000"
+
+  # 4. SealChain Next.js Web3 Frontend
+  client:
+    build:
+      context: ./client
+      dockerfile: Dockerfile
+    container_name: sealchain-client
+    restart: always
+    depends_on:
+      - server
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:5000/api
+    ports:
+      - "3000:3000"
+
+volumes:
+  postgres_data:

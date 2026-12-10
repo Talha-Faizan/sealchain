@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing and Coverage
+coverage/
+.nyc_output/
+coverage.json
+typechain/
+typechain-types/
+
+# Next.js
+.next/
+out/
+build/
+dist/
+
+# Production
+build/
+
+# Misc
+.DS_Store
+*.pem
+
+# Hardhat
+cache/
+artifacts/
+
+# Environment Variables (keep *.env.example templates)
+.env
+.env.*
+!.env.example
+
+# Docs, Academic Reports & Scratch/Reference Files
+docs/
+*.pdf
+*.docx
+client/scratch/
+client/public/reference/
+client/AGENTS.md
+scratch/
+uploads/
+server/uploads/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# Editor directories and files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

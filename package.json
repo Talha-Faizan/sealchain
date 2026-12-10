@@ -1,0 +1,32 @@
+{
+  "name": "sealchain",
+  "version": "1.0.0",
+  "description": "SealChain: Decentralized Tamper-Proof Academic & Professional Credential Verification System",
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "contracts:node": "npm --prefix contracts run node",
+    "contracts:compile": "npm --prefix contracts run compile",
+    "contracts:test": "npm --prefix contracts run test",
+    "contracts:deploy:local": "npm --prefix contracts run deploy:local",
+    "contracts:deploy:amoy": "npm --prefix contracts run deploy:amoy",
+    "contracts:deploy:sepolia": "npm --prefix contracts run deploy:sepolia",
+    "contracts:gas": "npm --prefix contracts run benchmark:gas",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down",
+    "lint": "npm --prefix client run lint && npm --prefix server run lint"
+  },
+  "keywords": [
+    "blockchain",
+    "credentials",
+    "merkle-tree",
+    "verifiable-credentials",
+    "soulbound-token",
+    "polygon-amoy",
+    "ethereum-sepolia",
+    "erc-5192",
+    "erc-2771"
+  ],
+  "author": "Talha",
+  "license": "UNLICENSED"
+}

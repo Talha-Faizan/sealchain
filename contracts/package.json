@@ -1,0 +1,29 @@
+{
+  "name": "sealchain-contracts",
+  "version": "1.0.0",
+  "description": "Smart contracts for SealChain Certificate Verification System",
+  "license": "UNLICENSED",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:coverage": "hardhat coverage",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:amoy": "hardhat run scripts/deploy.js --network amoy",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "seed": "hardhat run scripts/seed.js --network localhost",
+    "benchmark:gas": "hardhat run scripts/benchmark-gas.js --network localhost",
+    "test:flow": "hardhat run scripts/test-flow.js --network localhost",
+    "slither": "slither ."
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.5",
+    "solidity-coverage": "^0.8.12"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
